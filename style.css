@@ -1,0 +1,73 @@
+#Accounts{
+    background-color: gray;
+    width: 1500px;
+    height: 810px;
+    display: flex;
+    justify-content: center;
+    
+}
+#Accounts .Account{
+    background-color: white;
+    width: 400px;
+    height: 680px;
+    border-radius: 5px;
+       margin-top: 50px;
+}
+#Accounts .Account .Acc-header{
+    border-radius: 5px;
+}
+#Accounts .Account .Acc-header .header-img{
+  display: flex;           
+    justify-content: center;  
+    align-items: center;    
+    margin-bottom: 15px;
+
+}
+#Accounts .Account .Acc-header .header-img img{
+ width: 300px;
+    border-radius: 50%;
+    display: block;   
+}
+#Accounts .Account .Acc-header{
+    background-color:cornsilk;
+}
+#Accounts .Account .Acc-header .Acc-t2 p{
+    text-align: center;
+}
+#Accounts .Account .Acc-header .Acc-t1 h1{
+    text-align: center;
+}
+#Accounts .Account .Acc-main{
+    background-color: white;
+    display: flex;
+    justify-content: space-evenly;
+}
+#Accounts .Account .Acc-main .main-text1 p{
+    display: flex;
+    text-align: center;
+}
+#Accounts .Account .Acc-footer .footer1 {
+   display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#Accounts .Account .Acc-footer .footer1 a {
+    text-align: center;
+    text-decoration: none;
+    padding: 10px;
+    background-color:aqua;
+    border-radius: 5px;
+    color: white;
+}
+ #Accounts .Account .Acc-footer .footer3 a {
+     display: flex;
+    justify-content: center;
+     gap: 40px;             
+    align-items: center;
+    text-decoration: none;
+    position:static;
+    gap: 3px;                 
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+ }
